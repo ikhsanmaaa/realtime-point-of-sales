@@ -1,0 +1,13 @@
+.git
+.gitignore
+.vscode
+.next
+node_modules
+.env
+.env.*
+!env.example
+*.log
+README.md
+supabase
+Dockerfile
+.dockerignore

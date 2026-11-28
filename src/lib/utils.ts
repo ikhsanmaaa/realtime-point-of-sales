@@ -14,9 +14,7 @@ export function getImageData(event: ChangeEvent<HTMLInputElement>) {
 }
 
 export function convertIDR(number: number) {
-  return new Intl.NumberFormat("id-ID", {
-    style: "currency",
-    currency: "IDR",
+  return `Rp ${new Intl.NumberFormat("id-ID", {
     minimumFractionDigits: 0,
-  }).format(number);
+  }).format(number)}`;
 }

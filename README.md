@@ -3,7 +3,7 @@
 A realtime Point of Sales (POS) web application built using Next.js and Supabase Realtime.  
 This project simulates a modern cafe ordering system with live order updates, payment gateway integration, and interactive seat-based ordering.
 
-Live Demo: https://realtime-point-of-sales-seven.vercel.app/
+Live Demo: https://rpos.ikhsanma.my.id/
 
 ## login info
 - email: webdevproject01@gmail.com
@@ -41,7 +41,9 @@ Live Demo: https://realtime-point-of-sales-seven.vercel.app/
 - shadcn
 
 **Deployment**
-- Vercel
+- Podman (rootless) + Quadlet di satu VPS Oracle Cloud
+- Caddy sebagai reverse proxy dengan TLS otomatis (Let's Encrypt)
+- Image dibangun lokal, dijalankan sebagai systemd user service
 
 ---
 
